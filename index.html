@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sign Up | VitalityDiet</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container": "#e5eeff",
+              "on-tertiary-container": "#005038",
+              "on-background": "#0b1c30",
+              "surface-variant": "#d3e4fe",
+              "primary-fixed": "#6bfe9c",
+              "on-secondary": "#ffffff",
+              "primary-fixed-dim": "#4ae183",
+              outline: "#6c7b6d",
+              "on-secondary-fixed": "#121e18",
+              "on-secondary-container": "#58665d",
+              "on-primary-container": "#005027",
+              "error-container": "#ffdad6",
+              tertiary: "#1b6b4f",
+              primary: "#006d37",
+              "inverse-surface": "#213145",
+              "on-surface": "#0b1c30",
+              "surface-container-highest": "#d3e4fe",
+              "on-tertiary-fixed-variant": "#00513a",
+              error: "#ba1a1a",
+              "on-primary-fixed": "#00210c",
+              "secondary-container": "#d4e3d9",
+              "tertiary-fixed-dim": "#8bd6b4",
+              "surface-dim": "#cbdbf5",
+              "surface-bright": "#f8f9ff",
+              "tertiary-container": "#78c2a1",
+              "on-primary": "#ffffff",
+              "inverse-on-surface": "#eaf1ff",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed-variant": "#005228",
+              "primary-container": "#2ecc71",
+              background: "#f8f9ff",
+              "surface-tint": "#006d37",
+              "surface-container-high": "#dce9ff",
+              "on-error": "#ffffff",
+              "secondary-fixed-dim": "#bbcac0",
+              "on-tertiary-fixed": "#002115",
+              "secondary-fixed": "#d7e6dc",
+              "on-secondary-fixed-variant": "#3c4a42",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed": "#a6f2cf",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              md: "24px",
+              sm: "12px",
+              xl: "80px",
+              base: "8px",
+              lg: "48px",
+              "container-max": "1200px",
+              "margin-mobile": "16px",
+              gutter: "24px",
+              xs: "4px",
+            },
+            fontFamily: {
+              "body-lg": ["Inter"],
+              "headline-lg": ["Manrope"],
+              "body-md": ["Inter"],
+              "label-md": ["Inter"],
+              "headline-xl": ["Manrope"],
+              "label-sm": ["Inter"],
+              "headline-md": ["Manrope"],
+            },
+            fontSize: {
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "headline-lg": [
+                "32px",
+                { lineHeight: "40px", letterSpacing: "-0.01em", fontWeight: "700" },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "label-md": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }],
+              "headline-xl": [
+                "40px",
+                { lineHeight: "48px", letterSpacing: "-0.02em", fontWeight: "700" },
+              ],
+              "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500" }],
+              "headline-md": ["24px", { lineHeight: "32px", fontWeight: "600" }],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+      .form-shadow {
+        box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.04);
+      }
+      .input-focus-ring:focus {
+        outline: none;
+        box-shadow: 0 0 0 2px rgba(46, 204, 113, 0.2);
+      }
+    </style>
+  </head>
+  <body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
